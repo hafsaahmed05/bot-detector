@@ -1,59 +1,18 @@
-# ── Model artifacts ────────────────────────────────────────────────────────────
-models/
-*.joblib
-*.pkl
-*.pickle
-*.pt
-*.pth
-*.csv
-
-
-
-# ── Python ────────────────────────────────────────────────────────────────────
+# Python cache
 __pycache__/
-*.py[cod]
-*$py.class
-*.pyo
-.Python
-*.egg
-*.egg-info/
-dist/
-build/
-eggs/
-.eggs/
+*.pyc
 
-# ── Virtual environments ───────────────────────────────────────────────────────
+# Virtual env
 .venv/
-venv/
 env/
-ENV/
-.env
 
-# ── Jupyter ────────────────────────────────────────────────────────────────────
-.ipynb_checkpoints/
-*/.ipynb_checkpoints/
-*.ipynb_checkpoints
-
-# ── IDE ────────────────────────────────────────────────────────────────────────
+# VS / IDE
 .vscode/
-.idea/
-*.suo
-*.user
-*.userosscache
-*.sln.docstates
-*.code-workspace
+.vs/
 
-# ── OS ────────────────────────────────────────────────────────────────────────
-.DS_Store
-.DS_Store?
-._*
-.Spotlight-V100
-.Trashes
-ehthumbs.db
-Thumbs.db
-desktop.ini
+# ML artifacts
+models/
+data/
 
-# ── Logs & temp ───────────────────────────────────────────────────────────────
-*.log
-*.tmp
-*.temp
+# Jupyter
+.ipynb_checkpoints/
